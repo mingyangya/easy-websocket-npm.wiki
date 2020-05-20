@@ -45,7 +45,7 @@ var easyWebSocket = new EasyWebSocket();
 var easyWebSocket = new EasyWebSocket(option);
 ```
 
-`option` 是一个选填的 object 对象，具体配置定义请参阅 [公共属性及方法](/公共属性及方法)。
+`option` 是一个选填的 object 对象，具体配置定义请参阅 [公共属性及方法](./公共属性及方法)。
 
 ### 建立websocket的链接
 
